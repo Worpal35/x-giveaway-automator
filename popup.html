@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    :root {
+      --bg-color: #050505;
+      --card-bg: #111315;
+      --primary: #1d9bf0;
+      --accent-gradient: linear-gradient(135deg, #1d9bf0 0%, #0c68a6 100%);
+      --text-main: #e7e9ea;
+      --text-sub: #71767b;
+      --border: #2f3336;
+      --success: #00ba7c;
+    }
+
+    body {
+      width: 280px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 15px;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      margin: 0;
+      overflow: hidden;
+    }
+
+    /* Header Compact */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 14px; /* Başlık küçüldü */
+      font-weight: 700;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-transform: uppercase;
+    }
+
+    .badge {
+      font-size: 9px;
+      padding: 2px 5px;
+      border-radius: 3px;
+      background: rgba(29, 155, 240, 0.15);
+      color: var(--primary);
+    }
+
+    /* Label Compact */
+    label {
+      font-size: 11px;
+      color: var(--text-sub);
+      margin-bottom: 5px;
+      display: block;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    /* Textarea Expanded */
+    textarea {
+      width: 100%;
+      height: 120px;
+      margin-bottom: 10px;
+      background: var(--card-bg);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      box-sizing: border-box;
+      resize: none;
+      font-size: 12px;
+      font-family: monospace;
+      transition: border-color 0.2s;
+    }
+    textarea:focus { outline: none; border-color: var(--primary); }
+
+    /* Compact Buttons */
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 11px;
+      cursor: pointer;
+      transition: transform 0.1s ease, filter 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-transform: uppercase;
+    }
+
+    button:hover {
+      transform: scale(1.02);
+      filter: brightness(0.9);
+    }
+    button:active { transform: scale(1.02); }
+
+    #save-btn {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      color: var(--text-sub);
+      margin-bottom: 10px;
+    }
+    #save-btn:hover { border-color: var(--text-main); color: var(--text-main); }
+
+    #btn-video {
+      background: var(--accent-gradient);
+      color: white;
+    }
+
+    .tag-buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .tag-btn {
+      background: #1d1f23;
+      color: var(--text-main);
+      padding: 10px 5px;
+    }
+    .tag-btn:hover { background: #25282d; color: var(--primary); }
+
+    #status {
+      font-size: 10px;
+      text-align: center;
+      margin-top: 12px;
+      color: var(--text-sub);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+    .status-dot { width: 4px; height: 4px; background-color: var(--text-sub); border-radius: 50%; }
+    .status-active .status-dot { background-color: var(--success); box-shadow: 0 0 5px var(--success); }
+    
+    hr {
+      border: 0; height: 1px; background: var(--border);
+      margin: 10px 0; opacity: 0.3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>X Giveaway Automator</h2>
+    <span class="badge">Worpal</span>
+  </header>
+  
+  <label for="usernames">User List</label>
+  <textarea id="usernames" placeholder="@user1&#10;@user2..."></textarea>
+  
+  <button id="save-btn">💾 Save List</button>
+
+  <hr>
+
+  <button id="btn-video">▶ Video Task</button>
+  
+  <div class="tag-buttons">
+      <button class="tag-btn" id="btn-tag-1">1 Tag</button>
+      <button class="tag-btn" id="btn-tag-2">2 Tags</button>
+  </div>
+
+  <div id="status">
+    <span class="status-dot"></span>
+    <span id="status-text">Ready</span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
