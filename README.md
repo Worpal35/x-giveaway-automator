@@ -1,12 +1,12 @@
-# ⚡ X Giveaway Automator
+# ⚡ X Giveaway Joiner Bot
 
 **The minimalist automation suite designed to supercharge your X (formerly Twitter) & YouTube experience.**
 
-## 📖 What is X Giveaway Automator?
+## 📖 What is X Giveaway Joiner Bot?
 
-**X Giveaway Automator** is a lightweight browser extension built to automate repetitive social media tasks. It helps users save time by handling interactions like giveaway tagging, video link detection, and instant screenshot sharing with a sleek, dark-mode interface.
+**X Giveaway Joiner Bot** is a lightweight browser extension built to automate repetitive social media tasks. It helps users save time by handling interactions like giveaway tagging, video link detection, and instant screenshot sharing with a sleek, dark-mode interface.
 
-Whether you are a power user, a giveaway participant, or a content creator, X Giveaway Automator streamlines your workflow without compromising privacy.
+Whether you are a power user, a giveaway participant, or a content creator, X Giveaway Joiner Bot streamlines your workflow without compromising privacy.
 
 ---
 
@@ -21,7 +21,7 @@ Whether you are a power user, a giveaway participant, or a content creator, X Gi
 
 ## 🛠️ Installation Guide
 
-Since X Giveaway Automator is an open-source project, you can install it manually on any Chromium-based browser (Chrome, Edge, Brave) in under 1 minute:
+Since X Giveaway Joiner Bot is an open-source project, you can install it manually on any Chromium-based browser (Chrome, Edge, Brave) in under 1 minute:
 
 1.  **Download:** Click the green **Code** button above and select **Download ZIP**. Extract the folder to your computer.
 2.  **Open Extensions Menu:** In your browser, go to the URL: `chrome://extensions/`
@@ -29,7 +29,7 @@ Since X Giveaway Automator is an open-source project, you can install it manuall
 4.  **Load Extension:** Click the **Load unpacked** button in the top-left corner.
 5.  **Select Folder:** Choose the folder you just extracted (make sure it contains the `manifest.json` file).
 
-🎉 **That's it!** X Giveaway Automator is now active. Pin it to your toolbar for easy access.
+🎉 **That's it!** X Giveaway Joiner Bot is now active. Pin it to your toolbar for easy access.
 
 ---
 
@@ -44,7 +44,7 @@ Since X Giveaway Automator is an open-source project, you can install it manuall
 
 ### 2. Video Task Mode
 * If a tweet requires you to watch a video or visit a link, simply click **"▶ Start Video Task"**.
-* **Result:** X Giveaway Automator scans the tweet, finds the hidden link, and opens it for you automatically.
+* **Result:** X Giveaway Joiner Bot scans the tweet, finds the hidden link, and opens it for you automatically.
 
 ### 3. Snap & Paste (YouTube to X)
 * Open any YouTube video.
